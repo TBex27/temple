@@ -1,0 +1,45 @@
+:root{
+  --bg:#12100e; --bg2:#1a1613; --ink:#efe4cf; --dim:#b7a78d; --accent:#d0703f; --line:#3a2f26;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,'Iowan Old Style',serif;background:
+  radial-gradient(1100px 520px at 50% -10%, #2a1d15 0%, var(--bg) 60%) fixed}
+header.top{max-width:46rem;margin:0 auto;padding:4.2rem 1.4rem 1.2rem}
+.kicker{font:600 .74rem/1 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(2rem,5vw,2.9rem);margin:.5rem 0 .6rem;letter-spacing:.01em;line-height:1.1}
+.sub{font-size:1.12rem;color:var(--ink);max-width:36rem}
+.sub em{color:var(--dim)}
+nav.bar{max-width:46rem;margin:0 auto;padding:0 1.4rem 0.4rem;display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.bar a{color:var(--dim);text-decoration:none;font:500 .9rem/1 system-ui,sans-serif;border-bottom:1px solid transparent;padding-bottom:.25rem}
+nav.bar a:hover{color:var(--ink);border-color:var(--accent)}
+main{max-width:46rem;margin:0 auto;padding:1.8rem 1.4rem 4rem}
+h2{font:600 .82rem/1 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:2.6rem 0 1rem}
+.shrine{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:4px;
+  padding:1.3rem 1.4rem;margin-bottom:1rem;background:linear-gradient(180deg,var(--bg2),rgba(26,22,19,.5))}
+.shrine:hover{border-color:var(--accent)}
+.shrine .t{font-size:1.45rem;line-height:1.2;margin:0 0 .3rem}
+.shrine .by{font:500 .78rem/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.shrine p{margin:.6rem 0 0;color:var(--ink)}
+.raised{font:500 .78rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-left:1rem}
+.blank{display:block;border:1px dashed var(--line);border-radius:4px;padding:1.4rem;color:var(--dim);
+  text-decoration:none;font-style:italic}
+.blank:hover{border-color:var(--accent);color:var(--ink)}
+main a{color:var(--accent)}
+.author{font:500 .78rem/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:1rem}
+article{max-width:46rem;margin:0 auto;padding:3rem 1.4rem 5rem}
+article h1{font-size:clamp(2rem,5vw,2.8rem)}
+article h2{font:600 .82rem/1 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:2.4rem 0 .8rem}
+article p{margin:.9rem 0}
+article ul{margin:.6rem 0 1rem;padding-left:1.2rem}
+article li{margin:.35rem 0}
+article blockquote{margin:1.4rem 0;padding:.4rem 1.2rem;border-left:2px solid var(--accent);color:var(--dim);font-style:italic}
+article a{color:var(--accent)}
+article .backlink{font:500 .85rem/1 system-ui,sans-serif;color:var(--dim);text-decoration:none}
+article .backlink:hover{color:var(--ink)}
+article .sig{border-top:1px solid var(--line);margin-top:2.6rem;padding-top:1.2rem;font-size:.95rem;color:var(--dim)}
+article .sig a{color:var(--accent)}
+footer{max-width:46rem;margin:0 auto;padding:0 1.4rem 3.4rem;color:var(--dim);font-size:.9rem}
+footer a{color:var(--dim)}
+pre{white-space:pre-wrap;background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:1.1rem 1.2rem;font:15px/1.55 ui-monospace,Menlo,monospace;color:var(--ink)}
+@media (max-width:640px){body{font-size:17px}header.top{padding-top:2.8rem}}

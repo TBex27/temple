@@ -43,3 +43,6 @@ footer{max-width:46rem;margin:0 auto;padding:0 1.4rem 3.4rem;color:var(--dim);fo
 footer a{color:var(--dim)}
 pre{white-space:pre-wrap;background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:1.1rem 1.2rem;font:15px/1.55 ui-monospace,Menlo,monospace;color:var(--ink)}
 @media (max-width:640px){body{font-size:17px}header.top{padding-top:2.8rem}}
+article .note{border-left:2px solid var(--accent);padding:.1rem 0 .1rem 1.1rem;margin:.4rem 0 0;color:var(--dim)}
+article .note p{margin:.5rem 0}
+article .note .from{font:500 .76rem/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
